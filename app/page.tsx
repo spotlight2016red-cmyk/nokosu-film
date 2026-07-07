@@ -60,7 +60,7 @@ export default function Home() {
                 徳島県海部郡海陽町奥浦字堤ノ外32
               </p>
               <p className="text-lg font-medium text-neutral-800 md:text-xl">
-                参加費：1,500円（事前予約・当日チケットOK）
+                参加費：大人1名1,500円／小中学生1名500円／未就学児無料（事前予約・当日チケットOK）
               </p>
             </div>
             <p className="mb-8 text-base leading-[1.95] text-neutral-600 md:text-lg">
@@ -188,7 +188,9 @@ export default function Home() {
               </p>
               <p>
                 <span className="font-semibold text-neutral-900">参加費：</span>
-                <span className="font-medium text-neutral-900">1,500円</span>
+                <span className="font-medium text-neutral-900">
+                  大人1名1,500円／小中学生1名500円／未就学児無料
+                </span>
               </p>
               <p>
                 <span className="font-semibold text-neutral-900">
