@@ -62,7 +62,7 @@ export function ContactForm() {
 
         <div>
           <label className="mb-2 block text-lg text-neutral-500 md:text-xl">
-            ご用件 (申し込み or お問い合わせ)
+            ご用件
           </label>
           <select
             name="type"
@@ -74,10 +74,10 @@ export function ContactForm() {
             <option value="" disabled>
               ご用件を選択してください
             </option>
-            <option value="海陽町上映会に申し込む">
-              海陽町上映会に申し込む
+            <option value="上映について問い合わせる">
+              上映について問い合わせる
             </option>
-            <option value="問い合わせをする">問い合わせをする</option>
+            <option value="問い合わせをする">その他のお問い合わせ</option>
           </select>
         </div>
 
@@ -86,11 +86,7 @@ export function ContactForm() {
             メッセージ
           </label>
           <p className="mb-3 text-lg leading-[2] text-neutral-600 md:text-xl">
-            申込みの方は、参加人数をご記入ください。
-            <br />
-            お問い合わせの方は、ご質問内容をご記入ください。
-            <br />
-            事前決済をご希望の方は、その旨もご記入ください。
+            上映をご希望の地域・施設名や、ご質問内容をご記入ください。
           </p>
           <textarea
             name="message"
@@ -114,7 +110,7 @@ export function ContactForm() {
             type="submit"
             className="mx-auto block min-h-[3.75rem] w-full touch-manipulation rounded-xl bg-amber-400 px-8 py-5 text-center text-lg font-semibold text-neutral-900 shadow-[0_4px_18px_rgba(245,158,11,0.35)] ring-2 ring-amber-500/50 transition-colors hover:bg-amber-500 active:bg-amber-600 md:min-h-20 md:text-xl"
           >
-            申し込みを確定する
+            送信する
           </button>
         </div>
       </div>

@@ -47,28 +47,22 @@ export default function Home() {
               ドキュメンタリー映画『残すということ』
             </p>
             <p className="mb-6 text-2xl font-semibold leading-snug text-neutral-900 md:text-3xl">
-              海陽町上映会 決定
+              勝浦町の老人ホームでの開催を予定
             </p>
             <div className="mb-8 space-y-2 text-left sm:text-center">
-              <p className="text-xl font-semibold text-neutral-900 md:text-2xl">
-                日時：2026年7月18日（土）16:00〜18:00
-              </p>
               <p className="text-lg font-medium text-neutral-800 md:text-xl">
-                会場：NPO法人あったかいよう
+                利用者様対象
               </p>
-              <p className="text-base font-medium text-neutral-700 md:text-lg">
-                徳島県海部郡海陽町奥浦字堤ノ外32
-              </p>
-              <p className="text-lg font-medium text-neutral-800 md:text-xl">
-                参加費：大人1名1,500円／小中学生1名500円／未就学児無料（事前予約・当日チケットOK）
+              <p className="text-base leading-[1.95] text-neutral-600 md:text-lg">
+                詳細は順次お知らせいたします。
               </p>
             </div>
-            <p className="mb-8 text-base leading-[1.95] text-neutral-600 md:text-lg">
-              詳細は順次お知らせいたします。
+            <p className="mb-8 text-base leading-[1.95] text-neutral-700 md:text-lg">
+              地域・施設などでの上映をご希望の方は、お気軽にお問い合わせください。
             </p>
             <div className="flex flex-col items-center gap-5 sm:gap-6">
               <p className="text-lg font-medium leading-snug text-neutral-800 md:text-xl">
-                上映会のお問い合わせ・お申し込みはこちら
+                上映会のお問い合わせはこちら
               </p>
               <ApplyScreeningButton className="w-full sm:max-w-md" emphasis />
             </div>
@@ -145,28 +139,72 @@ export default function Home() {
         className="border-t border-neutral-200 bg-neutral-50/80 px-6 py-28 md:py-32"
       >
         <div className="mx-auto max-w-4xl space-y-14">
-          {/* ── 海陽町上映会（開催予定）: 白の明るいパネル ── */}
+          {/* ── 次回上映会（開催予定）: 白の明るいパネル ── */}
           <div className="rounded-2xl bg-white p-7 shadow-md ring-1 ring-neutral-900/10 md:p-10">
             <div className="mb-7 flex flex-wrap items-center gap-3">
               <span className="inline-block rounded-full bg-neutral-900 px-4 py-1.5 text-sm font-medium tracking-[0.2em] text-white md:text-base">
                 開催予定
               </span>
               <h2 className="text-xl font-semibold tracking-wide text-neutral-900 md:text-2xl">
-                海陽町上映会
+                次回上映会
               </h2>
             </div>
-            <p className="mb-4 text-sm font-medium tracking-[0.25em] text-neutral-500 md:text-base">
-              次回上映会
-            </p>
             <h3
               className="mb-2 text-xl font-medium text-neutral-800 md:text-2xl"
               style={{ fontWeight: 300 }}
             >
               ドキュメンタリー映画『残すということ』
             </h3>
-            <p className="mb-8 text-2xl font-semibold tracking-wide text-neutral-900 md:text-3xl">
-              海陽町上映会 決定
+            <p className="mb-6 text-2xl font-semibold tracking-wide text-neutral-900 md:text-3xl">
+              勝浦町の老人ホームでの開催を予定
             </p>
+            <div
+              className="space-y-4 text-lg leading-[2] text-neutral-800 md:text-xl"
+              style={{ fontWeight: 300 }}
+            >
+              <p>
+                <span className="font-semibold text-neutral-900">対象：</span>
+                <span className="font-medium text-neutral-900">
+                  利用者様対象
+                </span>
+              </p>
+              <p className="text-neutral-700">
+                詳細は順次お知らせいたします。
+              </p>
+              <p className="text-neutral-700">
+                地域・施設などでの上映をご希望の方は、お気軽にお問い合わせください。
+              </p>
+            </div>
+          </div>
+
+          {/* ── 海陽町上映会（上映済み・開催レポート）: 落ち着いたグレーのパネル ── */}
+          <div className="space-y-10 rounded-2xl bg-neutral-100 p-7 ring-1 ring-neutral-900/[0.06] md:p-10">
+            <div>
+              <div className="mb-3 flex flex-wrap items-center gap-3">
+                <span className="inline-block rounded-full border border-neutral-400 px-4 py-1.5 text-sm font-medium tracking-[0.2em] text-neutral-500 md:text-base">
+                  上映済み
+                </span>
+                <h2 className="text-xl font-semibold tracking-wide text-neutral-700 md:text-2xl">
+                  海陽町上映会 開催レポート
+                </h2>
+              </div>
+              <p
+                className="text-base tracking-wide text-neutral-500 md:text-lg"
+                style={{ fontWeight: 300 }}
+              >
+                2026年7月18日（土）開催。NPO法人あったかいようにて上映しました。
+              </p>
+            </div>
+
+            <div className="rounded-sm border border-neutral-200 bg-white px-6 py-7 text-center md:px-8 md:py-8">
+              <p className="text-xl font-semibold tracking-wide text-neutral-900 md:text-2xl">
+                開催御礼
+              </p>
+              <p className="mt-3 text-lg leading-[2] text-neutral-700 md:text-xl">
+                ご来場・ご協力いただいた皆さま、本当にありがとうございました。
+              </p>
+            </div>
+
             <div
               className="space-y-4 text-lg leading-[2] text-neutral-800 md:text-xl"
               style={{ fontWeight: 300 }}
@@ -186,27 +224,26 @@ export default function Home() {
                   徳島県海部郡海陽町奥浦字堤ノ外32
                 </span>
               </p>
-              <p>
-                <span className="font-semibold text-neutral-900">参加費：</span>
-                <span className="font-medium text-neutral-900">
-                  大人1名1,500円／小中学生1名500円／未就学児無料
-                </span>
-              </p>
-              <p>
-                <span className="font-semibold text-neutral-900">
-                  お申し込み：
-                </span>
-                <span className="font-medium text-neutral-900">
-                  事前予約・当日チケットのどちらでもOK
-                </span>
-              </p>
               <p className="text-neutral-700">
-                地域に残されてきた想いや記憶、そしてこれから何を未来へ残していくのか。映画上映を通じて、海陽町の皆さまと一緒に考える時間になればと思います。
-              </p>
-              <p className="text-neutral-600">
-                詳細は順次お知らせいたします。
+                上映後のアフタートークでは、それぞれの立場から「残すということ」について想いを語り合う、温かく熱のある時間となりました。
               </p>
             </div>
+
+            <figure>
+              <img
+                src="/kaiyo-screening-group.png"
+                alt="海陽町上映会後の集合写真"
+                className="w-full rounded-sm object-cover object-center"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption
+                className="mt-3 text-center text-base tracking-wide text-neutral-400 md:text-lg"
+                style={{ fontWeight: 300 }}
+              >
+                海陽町上映会後の集合写真
+              </figcaption>
+            </figure>
           </div>
 
           {/* ── 勝浦町上映会（上映済み・開催レポート）: 落ち着いたグレーのパネル ── */}
@@ -566,7 +603,40 @@ export default function Home() {
           NEWS
         </h2>
         <div className="relative" style={{ fontWeight: 300 }}>
-          <NewsRow date="2026.06" isLatest>
+          <NewsRow date="2026.07" isLatest>
+            <div className="space-y-6">
+              <p className="mb-4">海陽町上映会を開催しました</p>
+              <div className="space-y-4 text-lg leading-relaxed text-neutral-700 md:text-xl">
+                <p>
+                  2026年7月18日、NPO法人あったかいようにて、映画『残すということ』の上映会を開催しました。
+                </p>
+                <p>
+                  上映後のアフタートークでは、それぞれの立場から「残すということ」について想いを語り合う、温かく熱のある時間となりました。
+                </p>
+                <p>
+                  ご来場・ご協力いただいた皆さま、本当にありがとうございました。
+                </p>
+                <p>
+                  次回は、勝浦町の老人ホーム（利用者様対象）での開催を予定しております。
+                  <br />
+                  地域・施設などでの上映をご希望の方は、お気軽にお問い合わせください。
+                </p>
+              </div>
+              <figure className="pt-2">
+                <img
+                  src="/kaiyo-screening-group.png"
+                  alt="海陽町上映会後の集合写真"
+                  className="w-full rounded-sm object-cover object-center"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption className="mt-3 text-base tracking-wide text-neutral-400 md:text-lg">
+                  海陽町上映会（NPO法人あったかいよう）
+                </figcaption>
+              </figure>
+            </div>
+          </NewsRow>
+          <NewsRow date="2026.06">
             <div className="space-y-4">
               <p className="mb-4">海陽町上映会が決定しました</p>
               <p className="text-lg leading-relaxed text-neutral-700">
@@ -689,25 +759,21 @@ export default function Home() {
         className="mx-auto max-w-4xl scroll-mt-6 border-t border-neutral-200 px-6 py-28 md:py-32"
       >
         <h2 className="mb-7 text-lg tracking-[0.2em] text-neutral-500 md:mb-9 md:text-xl">
-          上映会のお申込み・お問い合わせ
+          上映会のお問い合わせ
         </h2>
         <p
           className="mb-5 max-w-2xl text-lg leading-[2] text-neutral-700 md:text-xl"
           style={{ fontWeight: 300 }}
         >
-          上映会へのご参加希望の方は、必要事項をご記入のうえお申し込みください。
-          <br />
-          ご不明点のある方も、こちらからお問い合わせいただけます。
+          地域・施設などでの上映をご希望の方、ご不明点のある方は、こちらからお問い合わせください。
         </p>
         <p
           className="mb-12 max-w-2xl text-base leading-[2] text-neutral-600 md:text-lg"
           style={{ fontWeight: 300 }}
         >
-          お申し込み後、当日現金払いまたは事前決済にてご参加いただけます。
+          次回は、勝浦町の老人ホーム（利用者様対象）での開催を予定しております。
           <br />
-          事前決済をご希望の方には、別途ご案内いたします。
-          <br />
-          店頭チケットでのお申し込みも可能です。
+          詳細が決まり次第、お知らせいたします。
         </p>
         <ContactForm />
       </section>
@@ -764,7 +830,7 @@ export default function Home() {
             この映画が、あなた自身の「残すということ」を見つめるきっかけになれば嬉しいです。
           </p>
           <p className="mb-5 text-lg font-medium text-neutral-800 md:text-xl">
-            上映会への参加はこちら
+            上映についてのお問い合わせはこちら
           </p>
           <ApplyScreeningButton emphasis />
         </div>
@@ -813,7 +879,7 @@ function ApplyScreeningButton({
         className
       }
     >
-      上映会に申し込む
+      お問い合わせ
     </a>
   );
 }
