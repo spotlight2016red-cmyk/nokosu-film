@@ -524,6 +524,29 @@ export default function Home() {
           <InfoRow label="製作状況" value="製作済み" />
         </div>
       </section>
+
+      {/* Pamphlet download */}
+      <section className="border-t border-neutral-200 bg-neutral-50/60 px-6 py-28 md:py-32">
+        <div className="mx-auto max-w-4xl text-center">
+          <h2 className="mb-6 text-lg tracking-[0.2em] text-neutral-500 md:mb-8 md:text-xl">
+            PAMPHLET
+          </h2>
+          <p
+            className="mb-10 text-lg leading-[2] text-neutral-700 md:text-xl"
+            style={{ fontWeight: 300 }}
+          >
+            パンフレットのデータダウンロードはこちらから
+          </p>
+          <a
+            href="/pamphlet.pdf"
+            download="残すということ_パンフレット.pdf"
+            className="inline-flex min-h-[3.75rem] touch-manipulation items-center justify-center rounded-full bg-neutral-900 px-10 py-5 text-lg font-medium tracking-wide text-white shadow-[0_4px_18px_rgba(0,0,0,0.18)] ring-2 ring-neutral-900/20 transition-[transform,box-shadow,background-color] hover:bg-neutral-800 hover:shadow-[0_6px_22px_rgba(0,0,0,0.22)] active:scale-[0.99] md:min-h-[4rem] md:text-xl"
+          >
+            PDFをダウンロード
+          </a>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-5xl px-6 py-28 md:py-32">
         <h2 className="mb-8 text-lg tracking-[0.2em] text-neutral-500 md:mb-10 md:text-xl">
           VISUAL
