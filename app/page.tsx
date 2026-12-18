@@ -66,11 +66,14 @@ export default function Home() {
             <p className="mb-8 text-base leading-[1.95] text-neutral-700 md:text-lg">
               地域・施設などでの上映をご希望の方は、お気軽にお問い合わせください。
             </p>
-            <div className="flex flex-col items-center gap-5 sm:gap-6">
-              <p className="text-lg font-medium leading-snug text-neutral-800 md:text-xl">
-                上映会のお問い合わせはこちら
-              </p>
-              <ApplyScreeningButton className="w-full sm:max-w-md" emphasis />
+            <div className="mx-auto grid w-full max-w-2xl gap-4 sm:grid-cols-2">
+              <a
+                href="#screening"
+                className="inline-flex min-h-[3.75rem] w-full touch-manipulation items-center justify-center rounded-full border-2 border-neutral-900 bg-white px-6 py-5 text-lg font-medium tracking-wide text-neutral-900 transition-[transform,background-color] hover:bg-neutral-100 active:scale-[0.99] sm:min-h-[4rem] sm:text-xl"
+              >
+                詳しくはこちら！
+              </a>
+              <ApplyScreeningButton className="w-full" emphasis />
             </div>
           </div>
         </div>
@@ -189,6 +192,19 @@ export default function Home() {
                 <h4 className="text-xl font-semibold leading-relaxed tracking-wide text-neutral-900 md:text-2xl">
                   残されてきた場所で、残すことを考える。
                 </h4>
+                <figure>
+                  <Image
+                    src="/kamojima-kominka-illustration.webp"
+                    alt="畳と障子、古い梁のある日本の古民家のイメージ"
+                    width={1440}
+                    height={810}
+                    sizes="(max-width: 768px) 90vw, 820px"
+                    className="h-auto w-full rounded-sm"
+                  />
+                  <figcaption className="mt-2 text-xs leading-relaxed text-neutral-500 md:text-sm">
+                    ※画像はイメージです。
+                  </figcaption>
+                </figure>
                 <div className="space-y-4 text-lg leading-[2] text-neutral-700 md:text-xl" style={{ fontWeight: 300 }}>
                   <p>今回の上映会の舞台は、鴨島町にある一軒の古民家です。</p>
                   <p>
@@ -203,6 +219,19 @@ export default function Home() {
                 <h4 className="text-xl font-semibold leading-relaxed tracking-wide text-neutral-900 md:text-2xl">
                   一杯の梅酒にも、残すという想いを。
                 </h4>
+                <figure>
+                  <Image
+                    src="/kamojima-umeshu-illustration.webp"
+                    alt="青梅と琥珀色の梅酒、木のテーブルのイメージ"
+                    width={1440}
+                    height={810}
+                    sizes="(max-width: 768px) 90vw, 820px"
+                    className="h-auto w-full rounded-sm"
+                  />
+                  <figcaption className="mt-2 text-xs leading-relaxed text-neutral-500 md:text-sm">
+                    ※画像はイメージです。
+                  </figcaption>
+                </figure>
                 <div className="space-y-4 text-lg leading-[2] text-neutral-700 md:text-xl" style={{ fontWeight: 300 }}>
                   <p>
                     今回の上映会では、地域で梅酒づくりに取り組む方の梅酒を味わっていただく予定です。
