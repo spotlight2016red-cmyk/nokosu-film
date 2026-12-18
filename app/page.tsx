@@ -172,7 +172,7 @@ export default function Home() {
               style={{ fontWeight: 300 }}
             >
               <p className="text-neutral-700">
-                地域で梅酒づくりに取り組む方のご協力のもと、鴨島町での上映会を予定しています。
+                地域おこし協力隊の水島歩夢さんにお声がけいただき、鴨島町での上映会を予定しています。
               </p>
               <InfoRow label="日時" value="2027年4月17日（土）17:00〜" />
               <InfoRow label="会場" value="徳島県吉野川市鴨島町（詳細は後日ご案内）" />
