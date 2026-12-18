@@ -47,14 +47,20 @@ export default function Home() {
               ドキュメンタリー映画『残すということ』
             </p>
             <p className="mb-6 text-2xl font-semibold leading-snug text-neutral-900 md:text-3xl">
-              勝浦町の老人ホームでの開催を予定
+              2027年4月17日（土）17:00〜
             </p>
             <div className="mb-8 space-y-2 text-left sm:text-center">
               <p className="text-lg font-medium text-neutral-800 md:text-xl">
-                利用者様対象
+                徳島県吉野川市鴨島町
+              </p>
+              <p className="text-lg font-medium text-neutral-800 md:text-xl">
+                上映＋1ドリンク 2,000円
+              </p>
+              <p className="text-base leading-[1.95] text-neutral-700 md:text-lg">
+                交流会（任意参加）：＋3,000円（予定・調整中）
               </p>
               <p className="text-base leading-[1.95] text-neutral-600 md:text-lg">
-                詳細は順次お知らせいたします。
+                会場の詳細・お申込み方法は順次お知らせいたします。
               </p>
             </div>
             <p className="mb-8 text-base leading-[1.95] text-neutral-700 md:text-lg">
@@ -156,20 +162,21 @@ export default function Home() {
               ドキュメンタリー映画『残すということ』
             </h3>
             <p className="mb-6 text-2xl font-semibold tracking-wide text-neutral-900 md:text-3xl">
-              勝浦町の老人ホームでの開催を予定
+              吉野川市鴨島町 上映会
             </p>
             <div
               className="space-y-4 text-lg leading-[2] text-neutral-800 md:text-xl"
               style={{ fontWeight: 300 }}
             >
-              <p>
-                <span className="font-semibold text-neutral-900">対象：</span>
-                <span className="font-medium text-neutral-900">
-                  利用者様対象
-                </span>
-              </p>
               <p className="text-neutral-700">
-                詳細は順次お知らせいたします。
+                地域で梅酒づくりに取り組む方のご協力のもと、鴨島町での上映会を予定しています。
+              </p>
+              <InfoRow label="日時" value="2027年4月17日（土）17:00〜" />
+              <InfoRow label="会場" value="徳島県吉野川市鴨島町（詳細は後日ご案内）" />
+              <InfoRow label="上映チケット" value="2,000円（1ドリンク付き）" />
+              <InfoRow label="交流会（任意参加）" value="＋3,000円（予定・調整中）" />
+              <p className="text-neutral-700">
+                会場の詳細・お申込み方法・交流会の詳細は順次お知らせいたします。
               </p>
               <p className="text-neutral-700">
                 地域・施設などでの上映をご希望の方は、お気軽にお問い合わせください。
@@ -626,7 +633,22 @@ export default function Home() {
           NEWS
         </h2>
         <div className="relative" style={{ fontWeight: 300 }}>
-          <NewsRow date="2026.07" isLatest>
+          <NewsRow date="2026.12" isLatest>
+            <div className="space-y-4">
+              <p className="mb-4">鴨島町での上映会を予定しています</p>
+              <p className="text-lg leading-relaxed text-neutral-700">
+                2027年4月17日（土）17:00より、徳島県吉野川市鴨島町にて上映会を予定しています。
+                上映チケットは1ドリンク付き2,000円。上映後の交流会は任意参加で、参加費は＋3,000円を予定しています（調整中）。
+              </p>
+              <p className="text-lg leading-relaxed text-neutral-700">
+                会場の詳細・お申込み方法は順次お知らせいたします。
+              </p>
+              <a href="#screening" className="inline-block font-medium text-neutral-900 underline underline-offset-4">
+                上映会の詳細
+              </a>
+            </div>
+          </NewsRow>
+          <NewsRow date="2026.07">
             <div className="space-y-6">
               <p className="mb-4">海陽町上映会を開催しました</p>
               <div className="space-y-4 text-lg leading-relaxed text-neutral-700 md:text-xl">
@@ -640,7 +662,7 @@ export default function Home() {
                   ご来場・ご協力いただいた皆さま、本当にありがとうございました。
                 </p>
                 <p>
-                  次回は、勝浦町の老人ホーム（利用者様対象）での開催を予定しております。
+                  掲載時点では、次回は勝浦町の老人ホーム（利用者様対象）での開催を予定していました。
                   <br />
                   地域・施設などでの上映をご希望の方は、お気軽にお問い合わせください。
                 </p>
@@ -794,9 +816,9 @@ export default function Home() {
           className="mb-12 max-w-2xl text-base leading-[2] text-neutral-600 md:text-lg"
           style={{ fontWeight: 300 }}
         >
-          次回は、勝浦町の老人ホーム（利用者様対象）での開催を予定しております。
+          次回は2027年4月17日（土）17:00より、吉野川市鴨島町での上映を予定しています。
           <br />
-          詳細が決まり次第、お知らせいたします。
+          会場の詳細・お申込み方法は決まり次第お知らせいたします。ご質問は下記フォームからお問い合わせください。
         </p>
         <ContactForm />
       </section>
@@ -814,22 +836,15 @@ export default function Home() {
             />
             <FaqItem
               q="当日参加はできますか？"
-              a="できる限り事前のお申込みをお願いしておりますが、空席状況により当日受付も検討します。"
+              a="次回上映会の当日参加・お申込み方法については、詳細が決まり次第お知らせいたします。"
             />
             <FaqItem
               q="駐車場はありますか？"
-              a="会場の駐車場と隣の道の駅の駐車場をご活用ください。"
+              a="次回上映会の駐車場については、会場の詳細とあわせてお知らせいたします。"
             />
             <FaqItem
               q="スマホが苦手でも申し込めますか？"
-              a={
-                <>
-                  はい。まずはお電話ください。ご対応いたします。
-                  <br />
-                  <br />
-                  当日、会場での受付も可能となりました！
-                </>
-              }
+              a="次回上映会のお申込み方法は、詳細が決まり次第お知らせいたします。"
             />
           </dl>
         </div>
