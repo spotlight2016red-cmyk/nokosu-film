@@ -182,6 +182,53 @@ export default function Home() {
                 地域・施設などでの上映をご希望の方は、お気軽にお問い合わせください。
               </p>
             </div>
+
+            {/* 鴨島町上映会のストーリー */}
+            <div className="mt-10 space-y-10 border-t border-neutral-200 pt-10 md:mt-12 md:space-y-12 md:pt-12">
+              <div className="space-y-5">
+                <h4 className="text-xl font-semibold leading-relaxed tracking-wide text-neutral-900 md:text-2xl">
+                  残されてきた場所で、残すことを考える。
+                </h4>
+                <div className="space-y-4 text-lg leading-[2] text-neutral-700 md:text-xl" style={{ fontWeight: 300 }}>
+                  <p>今回の上映会の舞台は、鴨島町にある一軒の古民家です。</p>
+                  <p>
+                    かつて空き家だったこの家は、大家さんが大切に管理を続けてきたことで、今も人が暮らせる場所として残っています。
+                  </p>
+                  <p>
+                    現在は、地域おこしに携わる若い世代が、昔ながらの面影を大切にしながら、新たな暮らしの場として手を加えています。
+                  </p>
+                </div>
+              </div>
+              <div className="space-y-5">
+                <h4 className="text-xl font-semibold leading-relaxed tracking-wide text-neutral-900 md:text-2xl">
+                  一杯の梅酒にも、残すという想いを。
+                </h4>
+                <div className="space-y-4 text-lg leading-[2] text-neutral-700 md:text-xl" style={{ fontWeight: 300 }}>
+                  <p>
+                    今回の上映会では、地域で梅酒づくりに取り組む方の梅酒を味わっていただく予定です。
+                  </p>
+                  <p>
+                    映画を通してだけでなく、実際に地域で受け継がれているものや、未来へつなごうとしている人の営みにも触れていただきたい。
+                  </p>
+                  <p>そんな想いから、ワンドリンク付きの上映会を企画しています。</p>
+                </div>
+              </div>
+              <div className="space-y-5">
+                <h4 className="text-xl font-semibold leading-relaxed tracking-wide text-neutral-900 md:text-2xl">
+                  それぞれの「残すということ」。
+                </h4>
+                <div className="space-y-4 text-lg leading-[2] text-neutral-700 md:text-xl" style={{ fontWeight: 300 }}>
+                  <p>
+                    映画を観たあとには、参加者同士で食事を楽しみながら、それぞれの想いや経験を語り合える時間も設ける予定です。
+                  </p>
+                  <p>古民家、梅酒、食、文化、人の想い。</p>
+                  <p>
+                    残すということは、昔のものをそのまま守ることだけではなく、受け継いだものを今の時代に活かし、未来へと手渡していくことなのかもしれません。
+                  </p>
+                  <p>そんなことを一緒に感じ、考える上映会になればと思っています。</p>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* ── 海陽町上映会（上映済み・開催レポート）: 落ち着いたグレーのパネル ── */}
